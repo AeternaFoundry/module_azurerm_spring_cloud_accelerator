@@ -26,7 +26,7 @@ EOT
         contains(["default"], v.name)
       )
     ])
-    error_message = "must be one of: default"
+    error_message = "must be one of: \"default\""
   }
   # Note: 1 additional provider-side validator is enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
